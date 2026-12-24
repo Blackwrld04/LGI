@@ -76,10 +76,10 @@ Native routes: Appearance; Accessibility → Display; Accessibility → Motion.
 | Reduce motion | Off |
 | Auto-play animated images | On |
 
-The Appearance page exposes a Liquid Glass preview and tint slider on this OS build. Do not generalize older Clear/Tinted instructions to every macOS version. No before/after accessibility comparison was performed.
+The Appearance page exposes a Liquid Glass preview and tint slider on this OS build. Do not generalize older Clear/Tinted instructions to every macOS version. The later design collection adds selected before/after transparency states; a reduced-motion behavior comparison remains pending.
 
 ## Resource sample limitations
 
 [baseline.json](baseline.json) contains timestamped process CPU and RSS observations. The current session was not idle-controlled. Samples cannot attribute CPU or memory to Liquid Glass, distinguish shader passes, establish GPU utilization, or compare Linux efficiency. A missing process means it was not observed by that sampling invocation, not that the OS never uses it.
 
-The preference table is a curated transcription, not a raw accessibility dump. Personal sidebar content and unrelated panels are excluded. Screenshots, recordings, display mode measurements, compositor traces and controlled effect-on/off experiments are pending.
+The preference table is a curated transcription, not a raw accessibility dump. Personal sidebar content and unrelated panels are excluded. [Native design screenshots and raster measurements](../../../docs/design-evidence.md) were subsequently added. Recordings, display mode measurements, compositor traces and controlled effect-on/off resource experiments remain pending.

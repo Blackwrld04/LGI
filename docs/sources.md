@@ -11,8 +11,14 @@ Checked 24 December 2026. Links target upstream documentation or a readable rend
 | A3 | [Applying Liquid Glass to custom views](https://developer.apple.com/documentation/SwiftUI/Applying-Liquid-Glass-to-custom-views) | Supported SwiftUI material integration and effect grouping | A Linux rendering API or recovered Apple implementation |
 | A4 | [Change Desktop & Dock settings](https://support.apple.com/en-nz/guide/mac-help/mchlp1119/mac) | Documented desktop/window/Dock options | This machine's selected settings or measured timing |
 | A5 | [Use the Dock on Mac](https://support.apple.com/en-ae/guide/mac-help/-mh35859/mac) | Dock access, badges and customization | Detailed animation curves or per-frame material response |
+| A6 | [Typography](https://developer.apple.com/design/human-interface-guidelines/typography.md) | macOS system typography and documented size guidance | Exact fonts/weights of individual captured controls |
+| A7 | [Motion](https://developer.apple.com/design/human-interface-guidelines/motion.md) | Motion design guidance | Locally measured timing or spring coefficients |
+| A8 | [Icons](https://developer.apple.com/design/human-interface-guidelines/icons.md) | Platform icon design guidance | Extracted assets or exact observed symbol identifiers |
+| A9 | [Layout](https://developer.apple.com/design/human-interface-guidelines/layout.md) | Platform layout guidance | Exact app/window dimensions in this run |
 
 Apple documentation pages may serve a JavaScript shell to some clients. Public search excerpts and the WWDC description were readable during collection; no full documentation archive or transcript was retained. The locally observed macOS 27.2.1 settings take precedence when describing this machine's configuration. WWDC25 is a historical design reference, not proof of every later revision.
+
+The typography, motion, icons and layout pages were read through their linked Markdown representations when the HTML pages returned JavaScript shells. [Twelve native captures](design-evidence.md) now provide direct visual evidence within the documented capture limits.
 
 ## Linux graphics and shell protocols
 

@@ -1,6 +1,6 @@
 # Component behavior atlas
 
-This is a coverage inventory, not a list of proven macOS behaviors. Every experiment below is pending. The reference configuration is [observed separately](../evidence/macos/2026-12-24/observations.md). “LGI boundary” describes a proposed implementation responsibility, not a recovered Apple architecture. Source identifiers resolve in the [source register](sources.md).
+This is a coverage inventory, not a list of proven macOS behaviors. Full experiments below remain pending. The [design evidence](design-evidence.md) adds partial observations of material endpoints, scrolled preview content, native controls and transparency states. The reference configuration is [observed separately](../evidence/macos/2026-12-24/observations.md). “LGI boundary” describes a proposed implementation responsibility, not a recovered Apple architecture. Source identifiers resolve in the [source register](sources.md).
 
 ## Material anatomy
 
@@ -76,4 +76,4 @@ No cross-desktop global app-menu parity, badge protocol, window preview API or m
 
 ## Coverage boundary
 
-The atlas currently inventories 35 shell/component experiments and ten material properties. It does not claim to enumerate every OS component. Audio rendering, boot experience, authentication, networking internals and device drivers beyond the display/input path are outside this collection. All visual and interaction experiments remain pending; only the settings and resource samples linked above have been collected locally.
+The atlas currently inventories 35 shell/component experiments and ten material properties. It does not claim to enumerate every OS component. Audio rendering, boot experience, authentication, networking internals and device drivers beyond the display/input path are outside this collection. Twelve native-window captures now support the limited design observations linked above. They do not complete the full interaction experiments, live Dock captures or Linux verification.

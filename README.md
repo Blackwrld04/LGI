@@ -7,6 +7,7 @@ Collected 24 December 2026. This is an evidence library, not a working desktop i
 ## Read the evidence
 
 - [Observed Mac configuration](evidence/macos/2026-12-24/observations.md): directly inspected Dock, appearance, window and accessibility settings.
+- [Native design evidence](docs/design-evidence.md): twelve original captures, light/dark and clear/tinted comparisons, geometry, color and typography measurements.
 - [Machine and process samples](evidence/macos/2026-12-24/baseline.json): filtered hardware/OS facts and ten process samples from the current session.
 - [Component behavior atlas](docs/component-atlas.md): component responsibilities, Linux boundaries and the evidence each component still needs.
 - [Graphics and resource architecture](docs/graphics-and-resources.md): input to scanout, live backdrop effects, synchronization, memory and frame budgets.
@@ -23,7 +24,7 @@ Collected 24 December 2026. This is an evidence library, not a working desktop i
 | Proposed | An LGI architecture or test requirement; not an assertion about Apple internals. |
 | Pending | Required evidence has not been captured. |
 
-No shader source, hidden Apple rendering algorithm, controlled performance comparison, Linux runtime result or motion capture is present yet. Screenshot and video evidence remain pending. All component experiments in the atlas are pending unless linked to an actual observation.
+Twelve native-window screenshots are available, including material previews and selected control states. No shader source, hidden Apple rendering algorithm, controlled performance comparison, Linux runtime result or motion recording is present yet. Live Dock and Control Center captures remain blocked by the available capture interface. Component experiments are pending except for the specific partial observations linked in the design evidence.
 
 ## Reproduce the Mac baseline
 
@@ -35,4 +36,4 @@ python3 tools/capture_macos_baseline.py evidence/macos/new-run/baseline.json --s
 
 The collector writes only selected hardware fields and four named shell processes. It excludes serial numbers, hardware UUIDs, usernames, window titles, command arguments, network details and application inventories. Review every new artifact before publishing.
 
-Apple descriptions establish observable design intent, not Linux implementation instructions. Linux protocol availability must be checked on the exact compositor, driver and versions under test. Original summaries link to upstream material; upstream source, artwork and recordings are not bundled.
+Apple descriptions establish observable design intent, not Linux implementation instructions. Linux protocol availability must be checked on the exact compositor, driver and versions under test. Original summaries link to upstream material. Native reference screenshots include the visible OS-provided preview; standalone upstream source, font files, extracted artwork and recordings are not bundled.

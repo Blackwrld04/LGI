@@ -1,6 +1,6 @@
 # Capture and verification protocol
 
-Status: proposed method; controlled runs and visual captures pending. This document makes missing evidence explicit rather than filling gaps with estimated Apple behavior.
+Status: proposed controlled method; twelve native-window reference captures are available in the [design evidence](design-evidence.md). Controlled runs and motion recordings remain pending. This document makes missing evidence explicit rather than filling gaps with estimated Apple behavior.
 
 ## Reproducible run record
 
@@ -18,7 +18,7 @@ Do not treat the hardware display label as its active mode. Do not treat a nomin
 
 ## Fixtures and capture sequence
 
-Use original local fixtures: a numbered high-contrast grid; small text at several sizes; uniform dark/light panels; saturated color bands; a slowly scrolling grid. Keep personal documents, notifications, account panels and music out of published media.
+For controlled experiments use original local fixtures: a numbered high-contrast grid; small text at several sizes; uniform dark/light panels; saturated color bands; a slowly scrolling grid. Native reference captures may include the OS-provided material preview, labeled as vendor-provided content rather than an original fixture. Keep personal documents, notifications, account panels and music out of published media.
 
 For each component: capture rest, hover, press, active/open, dismiss, reverse/interrupt and return-to-rest where those states apply. Repeat over light, dark and moving backgrounds. Use the same initial geometry and input sequence on Mac and Linux. An observed difference must name its OS/version/settings and the matching artifact pair.
 
@@ -86,10 +86,11 @@ Do not assign a “supported” label from a web compatibility table alone. Reco
 | Dock/appearance/window/accessibility selected settings | Collected; curated transcription |
 | Ten shell-process CPU/RSS samples | Collected; uncontrolled live session |
 | Public source register | Collected; linked, not archived |
-| Material reference images/filmstrips | Pending |
+| Native material/control reference images | Twelve collected; scope and measurements in design evidence |
+| Motion recordings/filmstrips | Pending; available interface exposes no video stream |
 | Dock interaction traces D01–D15 | Pending |
 | Other component interaction traces C01–C20 | Pending |
-| Material experiments G01–G08 | Pending |
+| Material experiments G01–G08 | Full controlled experiments pending; partial preview/tint/scroll and transparency-state references collected |
 | Controlled Mac effect-on/off resource comparison | Pending |
 | Linux implementation/runtime capability results | Pending |
 | GPU timings, energy and input-to-photon results | Pending |
