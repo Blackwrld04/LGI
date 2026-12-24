@@ -1,0 +1,575 @@
+{
+  "schema_version": 1,
+  "instrument": {
+    "name": "Pillow",
+    "version": "13.0.0"
+  },
+  "coordinate_system": "decoded image pixels; origin upper left; boxes use exclusive right/bottom",
+  "image_integrity": "original capture bytes retained without resampling, cropping or re-encoding",
+  "limits": [
+    "Embedded 72 DPI is file metadata, not physical display DPI.",
+    "Manual geometry estimates do not establish hit areas or exact layout constants.",
+    "Encoded colors depend on the embedded Display profile; sRGB values are separately color-managed with Pillow ImageCms.",
+    "Captured pointer/halo pixels may belong to capture tooling and are excluded from style conclusions.",
+    "Glyph ink bounds are raster measurements, not font point sizes or font-weight identification.",
+    "Accessibility excerpts may be diffs or unchanged-state responses; scenario context is recorded separately."
+  ],
+  "captures": [
+    {
+      "id": "appearance-dark-clear",
+      "file": "appearance-dark-clear.jpg",
+      "format": "JPEG",
+      "size_pixels": [
+        1472,
+        2112
+      ],
+      "sha256": "59ecaecaeeb87ca2068171dfd8509f27acf2c52f0946e74501af333aed53ffb2",
+      "icc_description": "Display",
+      "embedded_dpi": [
+        72,
+        72
+      ]
+    },
+    {
+      "id": "appearance-dark-tinted",
+      "file": "appearance-dark-tinted.jpg",
+      "format": "JPEG",
+      "size_pixels": [
+        1472,
+        2112
+      ],
+      "sha256": "b8265ce6e755d424837d0ef01af05edeb20e8f71d804ddffd9f81307aa3d0d7a",
+      "icc_description": "Display",
+      "embedded_dpi": [
+        72,
+        72
+      ]
+    },
+    {
+      "id": "appearance-light-clear",
+      "file": "appearance-light-clear.jpg",
+      "format": "JPEG",
+      "size_pixels": [
+        1472,
+        2112
+      ],
+      "sha256": "03514583f14b7da22df9542ce74af3f9030ca8a6a8d789ecea7127c72e4dd099",
+      "icc_description": "Display",
+      "embedded_dpi": [
+        72,
+        72
+      ]
+    },
+    {
+      "id": "appearance-light-tinted",
+      "file": "appearance-light-tinted.jpg",
+      "format": "JPEG",
+      "size_pixels": [
+        1472,
+        2112
+      ],
+      "sha256": "b22ad7ab34e39e6d637e5f25b8f18a568012202e29fbaba2b957c8086019bcec",
+      "icc_description": "Display",
+      "embedded_dpi": [
+        72,
+        72
+      ]
+    },
+    {
+      "id": "calculator-dark-operator",
+      "file": "calculator-dark-operator.jpg",
+      "format": "JPEG",
+      "size_pixels": [
+        460,
+        816
+      ],
+      "sha256": "9df7882eeb4b797211e930b269e70757e965d71c76fd12ef6931f2cdb89a241b",
+      "icc_description": "Display",
+      "embedded_dpi": [
+        72,
+        72
+      ]
+    },
+    {
+      "id": "accessibility-transparency-off",
+      "file": "accessibility-transparency-off.jpg",
+      "format": "JPEG",
+      "size_pixels": [
+        1472,
+        2112
+      ],
+      "sha256": "2009ccf08cb9bc14104b94e8c95819c496f96240f9cbc581fe3f3b32480287e6",
+      "icc_description": "Display",
+      "embedded_dpi": [
+        72,
+        72
+      ]
+    },
+    {
+      "id": "accessibility-transparency-on",
+      "file": "accessibility-transparency-on.jpg",
+      "format": "JPEG",
+      "size_pixels": [
+        1472,
+        2112
+      ],
+      "sha256": "565e5b66efa18c693f93356454d2177dfead0b751ba697f06b7857c6b1a964c6",
+      "icc_description": "Display",
+      "embedded_dpi": [
+        72,
+        72
+      ]
+    },
+    {
+      "id": "dock-settings-dark",
+      "file": "dock-settings-dark.jpg",
+      "format": "JPEG",
+      "size_pixels": [
+        1472,
+        2112
+      ],
+      "sha256": "57558f4b0feb58d714524350deaba47c47487596143c4fbd53ea5e50ad3829ce",
+      "icc_description": "Display",
+      "embedded_dpi": [
+        72,
+        72
+      ]
+    },
+    {
+      "id": "appearance-dark-midpoint",
+      "file": "appearance-dark-midpoint.jpg",
+      "format": "JPEG",
+      "size_pixels": [
+        1472,
+        2112
+      ],
+      "sha256": "16ab5fc081ab1da02ae3766a5f8971cfcdb285ab668f855535cc48c319ceb97e",
+      "icc_description": "Display",
+      "embedded_dpi": [
+        72,
+        72
+      ]
+    },
+    {
+      "id": "appearance-dark-scrolled",
+      "file": "appearance-dark-scrolled.jpg",
+      "format": "JPEG",
+      "size_pixels": [
+        1472,
+        2112
+      ],
+      "sha256": "6760e3e656b6346256dde59a7b1bd1b66e80c42d0d99c55ce33222e44faa9888",
+      "icc_description": "Display",
+      "embedded_dpi": [
+        72,
+        72
+      ]
+    },
+    {
+      "id": "calculator-dark-rest",
+      "file": "calculator-dark-rest.jpg",
+      "format": "JPEG",
+      "size_pixels": [
+        460,
+        816
+      ],
+      "sha256": "fa9b3f5488d3bfcd9c4a36ca7e62d97517238394894593b7e2e638be7b701d91",
+      "icc_description": "Display",
+      "embedded_dpi": [
+        72,
+        72
+      ]
+    },
+    {
+      "id": "calculator-light-system-dark-surface",
+      "file": "calculator-light-system-dark-surface.jpg",
+      "format": "JPEG",
+      "size_pixels": [
+        460,
+        816
+      ],
+      "sha256": "7094300a5dbdfa434e545abfc82b3a14c331ce3b6398f4b8ba1e487232b46221",
+      "icc_description": "Display",
+      "embedded_dpi": [
+        72,
+        72
+      ]
+    }
+  ],
+  "color_patches": [
+    {
+      "capture": "appearance-dark-clear",
+      "role": "content_background",
+      "box_xyxy_pixels": [
+        650,
+        790,
+        750,
+        810
+      ],
+      "median_encoded_rgb": [
+        32,
+        31,
+        36
+      ],
+      "median_srgb": [
+        32,
+        31,
+        36
+      ]
+    },
+    {
+      "capture": "appearance-dark-clear",
+      "role": "group_surface",
+      "box_xyxy_pixels": [
+        650,
+        190,
+        750,
+        210
+      ],
+      "median_encoded_rgb": [
+        39,
+        38,
+        43
+      ],
+      "median_srgb": [
+        39,
+        38,
+        43
+      ]
+    },
+    {
+      "capture": "appearance-dark-clear",
+      "role": "sidebar_background",
+      "box_xyxy_pixels": [
+        250,
+        1380,
+        350,
+        1420
+      ],
+      "median_encoded_rgb": [
+        37,
+        37,
+        49
+      ],
+      "median_srgb": [
+        37,
+        37,
+        49
+      ]
+    },
+    {
+      "capture": "appearance-dark-clear",
+      "role": "unfilled_slider_track",
+      "box_xyxy_pixels": [
+        1190,
+        721,
+        1220,
+        727
+      ],
+      "median_encoded_rgb": [
+        60,
+        59,
+        64
+      ],
+      "median_srgb": [
+        60,
+        59,
+        64
+      ]
+    },
+    {
+      "capture": "appearance-light-clear",
+      "role": "content_background",
+      "box_xyxy_pixels": [
+        650,
+        790,
+        750,
+        810
+      ],
+      "median_encoded_rgb": [
+        255,
+        255,
+        255
+      ],
+      "median_srgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "capture": "appearance-light-clear",
+      "role": "group_surface",
+      "box_xyxy_pixels": [
+        650,
+        190,
+        750,
+        210
+      ],
+      "median_encoded_rgb": [
+        247,
+        247,
+        247
+      ],
+      "median_srgb": [
+        247,
+        247,
+        247
+      ]
+    },
+    {
+      "capture": "appearance-light-clear",
+      "role": "sidebar_background",
+      "box_xyxy_pixels": [
+        250,
+        1380,
+        350,
+        1420
+      ],
+      "median_encoded_rgb": [
+        237,
+        237,
+        239
+      ],
+      "median_srgb": [
+        237,
+        237,
+        239
+      ]
+    },
+    {
+      "capture": "appearance-light-clear",
+      "role": "unfilled_slider_track",
+      "box_xyxy_pixels": [
+        1190,
+        721,
+        1220,
+        727
+      ],
+      "median_encoded_rgb": [
+        223,
+        223,
+        223
+      ],
+      "median_srgb": [
+        223,
+        223,
+        223
+      ]
+    }
+  ],
+  "geometry_estimates": [
+    {
+      "capture": "appearance-dark-clear",
+      "element": "sidebar_divider",
+      "bounds_xyxy_pixels": [
+        454,
+        0,
+        457,
+        2112
+      ],
+      "size_pixels": [
+        3,
+        2112
+      ],
+      "method": "manual raster boundary estimate",
+      "edge_uncertainty_pixels": 2
+    },
+    {
+      "capture": "appearance-dark-clear",
+      "element": "back_forward_capsule",
+      "bounds_xyxy_pixels": [
+        472,
+        16,
+        618,
+        88
+      ],
+      "size_pixels": [
+        146,
+        72
+      ],
+      "method": "manual raster boundary estimate",
+      "edge_uncertainty_pixels": 2
+    },
+    {
+      "capture": "appearance-dark-clear",
+      "element": "search_field",
+      "bounds_xyxy_pixels": [
+        20,
+        122,
+        436,
+        178
+      ],
+      "size_pixels": [
+        416,
+        56
+      ],
+      "method": "manual raster boundary estimate",
+      "edge_uncertainty_pixels": 2
+    },
+    {
+      "capture": "appearance-dark-clear",
+      "element": "appearance_group",
+      "bounds_xyxy_pixels": [
+        496,
+        128,
+        1432,
+        766
+      ],
+      "size_pixels": [
+        936,
+        638
+      ],
+      "method": "manual raster boundary estimate",
+      "edge_uncertainty_pixels": 2
+    },
+    {
+      "capture": "appearance-dark-clear",
+      "element": "material_preview_viewport",
+      "bounds_xyxy_pixels": [
+        876,
+        322,
+        1412,
+        682
+      ],
+      "size_pixels": [
+        536,
+        360
+      ],
+      "method": "manual raster boundary estimate",
+      "edge_uncertainty_pixels": 2
+    },
+    {
+      "capture": "appearance-dark-clear",
+      "element": "material_preview_share_more_capsule",
+      "bounds_xyxy_pixels": [
+        892,
+        338,
+        1039,
+        410
+      ],
+      "size_pixels": [
+        147,
+        72
+      ],
+      "method": "manual raster boundary estimate",
+      "edge_uncertainty_pixels": 2
+    },
+    {
+      "capture": "appearance-dark-clear",
+      "element": "material_preview_copy_circle",
+      "bounds_xyxy_pixels": [
+        1053,
+        338,
+        1127,
+        410
+      ],
+      "size_pixels": [
+        74,
+        72
+      ],
+      "method": "manual raster boundary estimate",
+      "edge_uncertainty_pixels": 2
+    },
+    {
+      "capture": "appearance-dark-clear",
+      "element": "material_preview_search_capsule",
+      "bounds_xyxy_pixels": [
+        1141,
+        338,
+        1396,
+        410
+      ],
+      "size_pixels": [
+        255,
+        72
+      ],
+      "method": "manual raster boundary estimate",
+      "edge_uncertainty_pixels": 2
+    },
+    {
+      "capture": "accessibility-transparency-off",
+      "element": "reduce_transparency_switch",
+      "bounds_xyxy_pixels": [
+        1340,
+        374,
+        1412,
+        406
+      ],
+      "size_pixels": [
+        72,
+        32
+      ],
+      "method": "manual raster boundary estimate",
+      "edge_uncertainty_pixels": 2
+    },
+    {
+      "capture": "calculator-dark-rest",
+      "element": "first_key_visual_circle",
+      "bounds_xyxy_pixels": [
+        20,
+        266,
+        116,
+        362
+      ],
+      "size_pixels": [
+        96,
+        96
+      ],
+      "method": "manual raster boundary estimate",
+      "edge_uncertainty_pixels": 2
+    },
+    {
+      "capture": "calculator-dark-rest",
+      "element": "second_key_visual_circle",
+      "bounds_xyxy_pixels": [
+        128,
+        266,
+        224,
+        362
+      ],
+      "size_pixels": [
+        96,
+        96
+      ],
+      "method": "manual raster boundary estimate",
+      "edge_uncertainty_pixels": 2
+    }
+  ],
+  "glyph_ink_measurements": [
+    {
+      "capture": "calculator-dark-rest",
+      "label": "key_7",
+      "search_box_xyxy_pixels": [
+        48,
+        389,
+        89,
+        457
+      ],
+      "threshold_all_rgb_channels_greater_than": 150,
+      "ink_box_xyxy_pixels": [
+        57,
+        407,
+        78,
+        438
+      ]
+    },
+    {
+      "capture": "calculator-dark-rest",
+      "label": "result_0",
+      "search_box_xyxy_pixels": [
+        390,
+        178,
+        444,
+        245
+      ],
+      "threshold_all_rgb_channels_greater_than": 150,
+      "ink_box_xyxy_pixels": [
+        405,
+        194,
+        437,
+        239
+      ]
+    }
+  ]
+}

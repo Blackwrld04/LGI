@@ -1,0 +1,122 @@
+[
+  {
+    "id": "appearance-dark-clear",
+    "started_utc": "2026-12-24T11:49:20.553Z",
+    "finished_utc": "2026-12-24T11:49:20.654Z",
+    "image": "appearance-dark-clear.jpg",
+    "accessibility": "appearance-dark-clear.ax.txt",
+    "note": "Dark selected, tint slider 0. Search sidebar replaces the account sidebar.",
+    "sha256": "59ecaecaeeb87ca2068171dfd8509f27acf2c52f0946e74501af333aed53ffb2",
+    "accessibility_format": "tool-returned excerpt or diff, not guaranteed full tree"
+  },
+  {
+    "id": "appearance-dark-tinted",
+    "started_utc": "2026-12-24T11:49:58.708Z",
+    "finished_utc": "2026-12-24T11:49:58.791Z",
+    "image": "appearance-dark-tinted.jpg",
+    "accessibility": "appearance-dark-tinted.ax.txt",
+    "note": "Dark selected, tint slider 1. Native settings preview, not an extracted standalone material.",
+    "sha256": "b8265ce6e755d424837d0ef01af05edeb20e8f71d804ddffd9f81307aa3d0d7a",
+    "accessibility_format": "tool-returned excerpt or diff, not guaranteed full tree"
+  },
+  {
+    "id": "appearance-light-clear",
+    "started_utc": "2026-12-24T11:50:22.350Z",
+    "finished_utc": "2026-12-24T11:50:22.433Z",
+    "image": "appearance-light-clear.jpg",
+    "accessibility": "appearance-light-clear.ax.txt",
+    "note": "Light selected, tint slider 0.",
+    "sha256": "03514583f14b7da22df9542ce74af3f9030ca8a6a8d789ecea7127c72e4dd099",
+    "accessibility_format": "tool-returned excerpt or diff, not guaranteed full tree"
+  },
+  {
+    "id": "appearance-light-tinted",
+    "started_utc": "2026-12-24T11:50:52.200Z",
+    "finished_utc": "2026-12-24T11:50:52.281Z",
+    "image": "appearance-light-tinted.jpg",
+    "accessibility": "appearance-light-tinted.ax.txt",
+    "note": "Light selected, tint slider 1.",
+    "sha256": "b22ad7ab34e39e6d637e5f25b8f18a568012202e29fbaba2b957c8086019bcec",
+    "accessibility_format": "tool-returned excerpt or diff, not guaranteed full tree"
+  },
+  {
+    "id": "calculator-dark-operator",
+    "started_utc": "2026-12-24T11:54:34.025Z",
+    "finished_utc": "2026-12-24T11:54:34.081Z",
+    "image": "calculator-dark-operator.jpg",
+    "accessibility": "calculator-dark-operator.ax.txt",
+    "note": "Input 1 +. Selected operator state, not a pressed-frame capture.",
+    "sha256": "9df7882eeb4b797211e930b269e70757e965d71c76fd12ef6931f2cdb89a241b",
+    "accessibility_format": "tool-returned excerpt or diff, not guaranteed full tree"
+  },
+  {
+    "id": "accessibility-transparency-off",
+    "started_utc": "2026-12-24T11:57:39.526Z",
+    "finished_utc": "2026-12-24T11:57:39.598Z",
+    "image": "accessibility-transparency-off.jpg",
+    "accessibility": "accessibility-transparency-off.ax.txt",
+    "note": "Reduce transparency off; top of Display settings, matching the on capture. Original value restored.",
+    "sha256": "2009ccf08cb9bc14104b94e8c95819c496f96240f9cbc581fe3f3b32480287e6",
+    "accessibility_format": "tool-returned excerpt or diff, not guaranteed full tree"
+  },
+  {
+    "id": "accessibility-transparency-on",
+    "started_utc": "2026-12-24T11:57:38.817Z",
+    "finished_utc": "2026-12-24T11:57:38.892Z",
+    "image": "accessibility-transparency-on.jpg",
+    "accessibility": "accessibility-transparency-on.ax.txt",
+    "note": "Reduce transparency on; top of Display settings.",
+    "sha256": "565e5b66efa18c693f93356454d2177dfead0b751ba697f06b7857c6b1a964c6",
+    "accessibility_format": "tool-returned excerpt or diff, not guaranteed full tree"
+  },
+  {
+    "id": "dock-settings-dark",
+    "started_utc": "2026-12-24T11:59:43.118Z",
+    "finished_utc": "2026-12-24T11:59:43.357Z",
+    "image": "dock-settings-dark.jpg",
+    "accessibility": "dock-settings-dark.ax.txt",
+    "note": "Dock configuration and native settings controls. This is not a screenshot of the Dock shelf.",
+    "sha256": "57558f4b0feb58d714524350deaba47c47487596143c4fbd53ea5e50ad3829ce",
+    "accessibility_format": "tool-returned excerpt or diff, not guaranteed full tree"
+  },
+  {
+    "id": "appearance-dark-midpoint",
+    "started_utc": "2026-12-24T12:01:49.948Z",
+    "finished_utc": "2026-12-24T12:01:50.038Z",
+    "image": "appearance-dark-midpoint.jpg",
+    "accessibility": "appearance-dark-midpoint.ax.txt",
+    "note": "Dark selected; tint slider 0.5. A parameter sample, not an animation frame.",
+    "sha256": "16ab5fc081ab1da02ae3766a5f8971cfcdb285ab668f855535cc48c319ceb97e",
+    "accessibility_format": "tool-returned excerpt or diff, not guaranteed full tree"
+  },
+  {
+    "id": "appearance-dark-scrolled",
+    "started_utc": "2026-12-24T12:02:34.224Z",
+    "finished_utc": "2026-12-24T12:02:34.306Z",
+    "image": "appearance-dark-scrolled.jpg",
+    "accessibility": "appearance-dark-scrolled.ax.txt",
+    "note": "Tint 0; preview scrolled one page. Geometry held by native app; changed content beneath toolbar.",
+    "sha256": "6760e3e656b6346256dde59a7b1bd1b66e80c42d0d99c55ce33222e44faa9888",
+    "accessibility_format": "tool-returned excerpt or diff, not guaranteed full tree"
+  },
+  {
+    "id": "calculator-dark-rest",
+    "started_utc": "2026-12-24T12:04:23.164Z",
+    "finished_utc": "2026-12-24T12:04:23.214Z",
+    "image": "calculator-dark-rest.jpg",
+    "accessibility": "calculator-dark-rest.ax.txt",
+    "note": "Zero result; dark rendered calculator surface. Capture does not prove an active/key window.",
+    "sha256": "fa9b3f5488d3bfcd9c4a36ca7e62d97517238394894593b7e2e638be7b701d91",
+    "accessibility_format": "tool-returned excerpt or diff, not guaranteed full tree"
+  },
+  {
+    "id": "calculator-light-system-dark-surface",
+    "started_utc": "2026-12-24T11:51:27.978Z",
+    "finished_utc": "2026-12-24T11:51:28.030Z",
+    "image": "calculator-light-system-dark-surface.jpg",
+    "accessibility": "calculator-light-system-dark-surface.ax.txt",
+    "note": "System appearance was light; the captured Calculator window remained dark. No per-app appearance cause was established.",
+    "sha256": "7094300a5dbdfa434e545abfc82b3a14c331ce3b6398f4b8ba1e487232b46221",
+    "accessibility_format": "tool-returned excerpt or diff, not guaranteed full tree"
+  }
+]
