@@ -1,0 +1,287 @@
+{
+  "schema_version": 1,
+  "evidence_class": "measured_uncontrolled_session",
+  "os": {
+    "product": "macOS",
+    "version": "27.2.1",
+    "build": "26B131"
+  },
+  "hardware": {
+    "machine_model": "Mac17,9",
+    "chip_type": "Apple M5 Pro",
+    "physical_memory": "24 GB",
+    "number_processors": "proc 15:5:10:0"
+  },
+  "graphics": [
+    {
+      "model": "Apple M5 Pro",
+      "displays": [
+        {
+          "spdisplays_display_type": "spdisplays_built-in-liquid-retina-xdr",
+          "spdisplays_main": "spdisplays_yes",
+          "spdisplays_online": "spdisplays_yes"
+        }
+      ]
+    }
+  ],
+  "sample_interval_seconds": 1.0,
+  "limitations": [
+    "Foreground work and other applications were not controlled.",
+    "ps CPU values are operating-system process statistics, not isolated effect costs or interval GPU measurements.",
+    "RSS is resident process memory and cannot be summed as unique physical memory or equated with GPU allocation.",
+    "No GPU utilization, energy, animation timing, actual refresh rate or input-to-photon latency was measured.",
+    "CPU processor layout is preserved as system_profiler text; it is not a GPU core count."
+  ],
+  "observations": [
+    {
+      "at_utc": "2026-12-24T11:14:27.693414+00:00",
+      "processes": [
+        {
+          "name": "WindowServer",
+          "ps_cpu_percent": 40.9,
+          "rss_kib": 147840
+        },
+        {
+          "name": "Dock",
+          "ps_cpu_percent": 0.0,
+          "rss_kib": 20384
+        },
+        {
+          "name": "ControlCenter",
+          "ps_cpu_percent": 0.1,
+          "rss_kib": 61904
+        },
+        {
+          "name": "SystemUIServer",
+          "ps_cpu_percent": 0.0,
+          "rss_kib": 5376
+        }
+      ]
+    },
+    {
+      "at_utc": "2026-12-24T11:14:28.746930+00:00",
+      "processes": [
+        {
+          "name": "WindowServer",
+          "ps_cpu_percent": 40.3,
+          "rss_kib": 147840
+        },
+        {
+          "name": "Dock",
+          "ps_cpu_percent": 0.0,
+          "rss_kib": 20384
+        },
+        {
+          "name": "ControlCenter",
+          "ps_cpu_percent": 0.1,
+          "rss_kib": 61904
+        },
+        {
+          "name": "SystemUIServer",
+          "ps_cpu_percent": 0.0,
+          "rss_kib": 5376
+        }
+      ]
+    },
+    {
+      "at_utc": "2026-12-24T11:14:29.803278+00:00",
+      "processes": [
+        {
+          "name": "WindowServer",
+          "ps_cpu_percent": 38.9,
+          "rss_kib": 147840
+        },
+        {
+          "name": "Dock",
+          "ps_cpu_percent": 0.0,
+          "rss_kib": 20384
+        },
+        {
+          "name": "ControlCenter",
+          "ps_cpu_percent": 0.1,
+          "rss_kib": 61904
+        },
+        {
+          "name": "SystemUIServer",
+          "ps_cpu_percent": 0.0,
+          "rss_kib": 5376
+        }
+      ]
+    },
+    {
+      "at_utc": "2026-12-24T11:14:30.851054+00:00",
+      "processes": [
+        {
+          "name": "WindowServer",
+          "ps_cpu_percent": 41.8,
+          "rss_kib": 147840
+        },
+        {
+          "name": "Dock",
+          "ps_cpu_percent": 0.0,
+          "rss_kib": 20384
+        },
+        {
+          "name": "ControlCenter",
+          "ps_cpu_percent": 0.1,
+          "rss_kib": 61904
+        },
+        {
+          "name": "SystemUIServer",
+          "ps_cpu_percent": 0.0,
+          "rss_kib": 5376
+        }
+      ]
+    },
+    {
+      "at_utc": "2026-12-24T11:14:31.894879+00:00",
+      "processes": [
+        {
+          "name": "WindowServer",
+          "ps_cpu_percent": 39.5,
+          "rss_kib": 147856
+        },
+        {
+          "name": "Dock",
+          "ps_cpu_percent": 0.0,
+          "rss_kib": 20384
+        },
+        {
+          "name": "ControlCenter",
+          "ps_cpu_percent": 0.1,
+          "rss_kib": 61904
+        },
+        {
+          "name": "SystemUIServer",
+          "ps_cpu_percent": 0.0,
+          "rss_kib": 5376
+        }
+      ]
+    },
+    {
+      "at_utc": "2026-12-24T11:14:32.950791+00:00",
+      "processes": [
+        {
+          "name": "WindowServer",
+          "ps_cpu_percent": 40.6,
+          "rss_kib": 147824
+        },
+        {
+          "name": "Dock",
+          "ps_cpu_percent": 0.0,
+          "rss_kib": 20384
+        },
+        {
+          "name": "ControlCenter",
+          "ps_cpu_percent": 0.1,
+          "rss_kib": 61904
+        },
+        {
+          "name": "SystemUIServer",
+          "ps_cpu_percent": 0.0,
+          "rss_kib": 5376
+        }
+      ]
+    },
+    {
+      "at_utc": "2026-12-24T11:14:34.004723+00:00",
+      "processes": [
+        {
+          "name": "WindowServer",
+          "ps_cpu_percent": 42.8,
+          "rss_kib": 147824
+        },
+        {
+          "name": "Dock",
+          "ps_cpu_percent": 0.0,
+          "rss_kib": 20384
+        },
+        {
+          "name": "ControlCenter",
+          "ps_cpu_percent": 0.1,
+          "rss_kib": 61904
+        },
+        {
+          "name": "SystemUIServer",
+          "ps_cpu_percent": 0.0,
+          "rss_kib": 5376
+        }
+      ]
+    },
+    {
+      "at_utc": "2026-12-24T11:14:35.054660+00:00",
+      "processes": [
+        {
+          "name": "WindowServer",
+          "ps_cpu_percent": 39.9,
+          "rss_kib": 147824
+        },
+        {
+          "name": "Dock",
+          "ps_cpu_percent": 0.0,
+          "rss_kib": 20384
+        },
+        {
+          "name": "ControlCenter",
+          "ps_cpu_percent": 0.1,
+          "rss_kib": 61904
+        },
+        {
+          "name": "SystemUIServer",
+          "ps_cpu_percent": 0.0,
+          "rss_kib": 5376
+        }
+      ]
+    },
+    {
+      "at_utc": "2026-12-24T11:14:36.111091+00:00",
+      "processes": [
+        {
+          "name": "WindowServer",
+          "ps_cpu_percent": 38.0,
+          "rss_kib": 147824
+        },
+        {
+          "name": "Dock",
+          "ps_cpu_percent": 0.0,
+          "rss_kib": 20384
+        },
+        {
+          "name": "ControlCenter",
+          "ps_cpu_percent": 0.0,
+          "rss_kib": 61856
+        },
+        {
+          "name": "SystemUIServer",
+          "ps_cpu_percent": 0.0,
+          "rss_kib": 5376
+        }
+      ]
+    },
+    {
+      "at_utc": "2026-12-24T11:14:37.166456+00:00",
+      "processes": [
+        {
+          "name": "WindowServer",
+          "ps_cpu_percent": 40.9,
+          "rss_kib": 147824
+        },
+        {
+          "name": "Dock",
+          "ps_cpu_percent": 0.0,
+          "rss_kib": 20384
+        },
+        {
+          "name": "ControlCenter",
+          "ps_cpu_percent": 0.1,
+          "rss_kib": 61856
+        },
+        {
+          "name": "SystemUIServer",
+          "ps_cpu_percent": 0.0,
+          "rss_kib": 5376
+        }
+      ]
+    }
+  ]
+}
